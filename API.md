@@ -50,3 +50,5 @@ localtime 함수를 사용할 때 반환되는 값이 정적인 구조체 포인
 만약 해당 포인터 값을 그대로 사용할 경우 두번째 localtime 함수가 호출될 때 이전 포인터 값이 덮어 씌워지게 된다. <br>
 따라서 만약 해당 반환값을 사용해야할 경우 따로 tm 구조체를 선언한 뒤 값을 복사하여 사용하도록 한다. <br>
 
+[stackoverflow 참고](https://stackoverflow.com/questions/24026224/calling-time-in-c-changes-my-struct-tm)
+
